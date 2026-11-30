@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "clients": [
     {
       "handle": "BastiGHG",
@@ -9,8 +9,8 @@
       "bgImage": "/images/bastighg.png",
       "highlight": false,
       "stats": {
-        "views": 1256796909,
-        "videos": 1815,
+        "views": 1260685223,
+        "videos": 1817,
         "subscribers": 2380000
       }
     },
@@ -22,9 +22,9 @@
       "bgImage": "/images/bastian.png",
       "highlight": true,
       "stats": {
-        "views": 214582569,
-        "videos": 805,
-        "subscribers": 885000
+        "views": 215495367,
+        "videos": 807,
+        "subscribers": 886000
       }
     },
     {
@@ -35,7 +35,7 @@
       "bgImage": "/images/bastighg-bonus.png",
       "highlight": false,
       "stats": {
-        "views": 53271263,
+        "views": 53304101,
         "videos": 1284,
         "subscribers": 237000
       }
@@ -50,9 +50,9 @@
       "bgSoftLeft": true,
       "highlight": false,
       "stats": {
-        "views": 534688,
-        "videos": 93,
-        "subscribers": 3140
+        "views": 552370,
+        "videos": 94,
+        "subscribers": 3160
       }
     },
     {
@@ -63,9 +63,9 @@
       "bgImage": "/images/merleperle.jpg",
       "highlight": false,
       "stats": {
-        "views": 938651,
+        "views": 939396,
         "videos": 5,
-        "subscribers": 35200
+        "subscribers": 35300
       }
     },
     {
@@ -76,7 +76,7 @@
       "bgImage": "/images/moerli.jpg",
       "highlight": false,
       "stats": {
-        "views": 5744194,
+        "views": 5771743,
         "videos": 35,
         "subscribers": 10900
       }
